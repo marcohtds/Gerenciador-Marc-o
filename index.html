@@ -8,29 +8,17 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 
-<form>
-
-    
-</form>
-
 <body class="container">
-    <h1>Gerenciador</h1>
-    <h2>Atividades</h2>
-    <h3>Lista de ativdades</h3>
-    <p>Bem-vindos ao gerenciador de tarefas</p>
-    <input type="text" placeholder="Título">
-    <input type="text" placeholder="Descrição">
-    <h2>Listagem de tarefas</h2>
-    <ol>
-        <li>lavar pratos</li>
-        <br>
-        <li>ler livros</li>
-        <br>
-        <li>Lavar a motos</li>
-        <br>
-    </ol>
-    <button> Excluir</button>
-    <button> Concluir</button>
-</body>
+    <h1>Gerenciador de Tarefas</h1>
+
+    <form id="task-form">
+      <input id="title" type="text" placeholder="Digite uma tarefa" required />
+      <input id="description" type="text" placeholder="Descrição da tarefa" />
+      <button type="submit">Adicionar</button>
+    </form>
+    <ul id="task-list"></ul>
+
+    <script src="script.js"></script>
+  </body>
 
 </html>
